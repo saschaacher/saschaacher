@@ -23,8 +23,6 @@ of artificial intelligence, distributed computing and data engineering.
 
 ## Current Projects
 
-## Current Projects
-
 | Project | Description |
 |---|---|
 | **rvnhub** | High-performance edge gateway and distributed agentic infrastructure in Rust, exploring agent lifecycle management, orchestration, model routing, governance and observability. |
