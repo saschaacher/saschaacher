@@ -23,12 +23,14 @@ of artificial intelligence, distributed computing and data engineering.
 
 ## Current Projects
 
+## Current Projects
+
 | Project | Description |
 |---|---|
-| **rvnhub** | High-performance AI gateway in Rust, exploring model routing, observability, governance and cost optimisation. |
-| **rvnllm** | Experimental Rust-based LLM framework exploring transformer architectures, quantisation and inference including tooling. |
+| **rvnhub** | High-performance edge gateway and distributed agentic infrastructure in Rust, exploring agent lifecycle management, orchestration, model routing, governance and observability. |
+| **rvnllm** | Experimental LLM infrastructure and developer tooling in Rust, exploring transformer architectures, training, quantisation, optimisation and inference. |
 | **thirdrule** | AI-powered platform for generating, deploying and playing instant HTML5 games. |
-| **finddit** | Agentic Image Search - Research into multimodal retrieval, semantic search, object recognition and agent-based reasoning. |
+| **finddit** | Intelligent search engine exploring multimodal retrieval, semantic search, object recognition and distributed agentic discovery. |
 
 ## Technology
 
