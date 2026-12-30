@@ -25,10 +25,10 @@ of artificial intelligence, distributed computing and data engineering.
 
 | Project | Description |
 |---|---|
-| **SIAH** | High-performance AI gateway in Rust, exploring model routing, observability, governance and cost optimisation. |
-| **SIALM** | Experimental Rust-based LLM framework exploring transformer architectures, quantisation and inference. |
+| **siahub** | High-performance AI gateway in Rust, exploring model routing, observability, governance and cost optimisation. |
+| **siallm** | Experimental Rust-based LLM framework exploring transformer architectures, quantisation and inference. |
 | **Thirdrule** | AI-powered platform for generating, deploying and playing instant HTML5 games. |
-| **Agentic Image Search** | Research into multimodal retrieval, semantic search, object recognition and agent-based reasoning. |
+| **Finddit** | Agentic Image Search - Research into multimodal retrieval, semantic search, object recognition and agent-based reasoning. |
 
 ## Technology
 
